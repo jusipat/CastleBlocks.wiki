@@ -12,7 +12,9 @@ In the latest version of CastleBlocks there are **5 different brick variants**.
 In the backport to Forge 1.7.10 there are **only two brick variants listed below:**\
 ***
 * Stone Castle Bricks 
+
  ![Stone Castle Bricks](https://i.imgur.com/b7JWPRa.png)
 ***
 * Sandstone Castle Bricks 
+
  ![Sandstone Blocks](https://i.imgur.com/BMCt0L9.png)
