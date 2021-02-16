@@ -36,3 +36,7 @@ The information displayed from right-clicking with a trowel is subtly different 
 
 ![Fabric](https://i.imgur.com/zPiQ69w.png)
 1.16+ versions of CastleBlocks Fabric display the indicator above the hotbar.
+
+* ### Particle effects
+
+The Fabric 1.16 version of CastleBlocks creates particle effects on trowelling, this is not present in the Forge version.
