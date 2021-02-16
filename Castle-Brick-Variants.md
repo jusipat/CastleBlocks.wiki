@@ -18,3 +18,6 @@ In the backport to Forge 1.7.10 there are **only two brick variants listed below
 * Sandstone Castle Bricks 
 
  ![Sandstone Blocks](https://i.imgur.com/BMCt0L9.png)
+
+***
+_Fun fact!_, the stone brick textures for 1.7.10 retain the **classic programmer art** style!
