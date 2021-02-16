@@ -1,6 +1,6 @@
 ![Castle Brick Variants](https://i.imgur.com/Qnj2V9Y.png)
 ## Castle Brick Variants
-_Note,_ there is no difference between castle brick variants, hardness values, resistance etc. remain the same.
+_Note,_ there is no difference between castle brick variants. Their respective hardness values, resistance etc. remain the same no matter the variant.
 ### _Fabric 1.16+_
 In the latest version of CastleBlocks there are **5 different brick variants**.
 * Stone Castle Bricks
