@@ -1,1 +1,1 @@
-![Castle Brick Variants](https://imgur.com/a/k3tMswf)
+![CastleBrick Variants](https://imgur.com/a/k3tMswf)
