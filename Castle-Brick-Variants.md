@@ -1,4 +1,12 @@
 ![Castle Brick Variants](https://i.imgur.com/Qnj2V9Y.png)
 ## Castle Brick Variants
-### _Fabric_
+### _Fabric 1.16+_
 In the latest version of CastleBlocks there are **5 different brick variants**.
+
+### _Forge 1.7.10_
+In the backport to Forge 1.7.10 there are only two brick variants listed below:
+* Stone Castle Bricks
+* Andesite Castle Bricks
+* Granite Castle Bricks
+* Diorite Castle Bricks
+* Sandstone Castle Bricks
