@@ -2,4 +2,4 @@
 
 Here you can find everything you need to know about the CastleBlocks mod!
 
-See 
+See [all the castle brick variants here!](https://github.com/jusipat/CastleBlocks/wiki/Castle-Brick-Variants)
