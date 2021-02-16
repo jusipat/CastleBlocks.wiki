@@ -8,7 +8,7 @@ When you place or create a castle brick block, you become the owner of that bloc
 For you, the block breaks quickly, but for any other player the block will take a really long time to break.
 
 ## Creating Castle Bricks
-To create castle bricks, you will need to create a trowel with one iron and one stick.
+To create castle bricks, you will need to create a trowel with one iron ingot and one stick.
 
 ![Trowel Crafting](https://i.imgur.com/00pVLxh.png)
 
