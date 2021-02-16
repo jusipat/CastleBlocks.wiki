@@ -1,6 +1,6 @@
 # CastleBlocks Guide
 
-This page containts all the information you need to start using CastleBlocks. 
+This page contains all the information you need to start using CastleBlocks. 
 
 ## Castle Bricks
 Castle bricks are special types of building blocks that take longer to mine for other players. 
