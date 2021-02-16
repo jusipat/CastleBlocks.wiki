@@ -21,3 +21,18 @@ You can right click on certain blocks with the trowel to turn them into castle b
 - Cut Sandstone (any sandstone in 1.7.10) -> Sandstone Castle Bricks
 
 Right clicking on any type of castle brick with the trowel will tell you who owns that brick.
+
+## Differences in version
+There are some subtle differences between the Fabric and Forge versions, they are listed below:
+
+* ### Ownership indication
+
+The information displayed from right-clicking with a trowel is subtly different between Fabric and Forge,
+
+![Forge](https://i.imgur.com/dDCxbjD.png)
+1.7.10 displays the ownership of a castle brick via the chat log. Only you can see this message.
+
+***
+
+![Fabric](https://i.imgur.com/zPiQ69w.png)
+1.16+ versions of CastleBlocks Fabric display the indicator above the hotbar.
