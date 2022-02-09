@@ -43,3 +43,7 @@ The information displayed from right-clicking with a trowel is subtly different 
 * ### Particle effects
 
 The Fabric 1.16 version of CastleBlocks creates particle effects on trowelling, this is not present in the Forge version.
+
+* ### Entrenchment
+
+After logging off using the Forge 1.7.10 version, you will not be able to break your placed castle bricks. They are considered "entrenched" in the world and will remain there unless removed. _Pssst.. castle bricks make great looking ruins!_
