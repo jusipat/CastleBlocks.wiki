@@ -22,7 +22,9 @@ You can right click on certain blocks with the trowel to turn them into castle b
 - Polished Diorite -> Diorite Castle Bricks
 - Polished Granite -> Granite Castle Bricks
 - Cut Sandstone (any sandstone in 1.7.10) -> Sandstone Castle Bricks
+
 **_Added after version 1.0.4_**
+
 - Polished Blackstone -> Blackstone Castle Bricks
 - Deepslate -> Deepslate Castle Bricks
 - Nether Bricks -> Nether Castle Bricks
