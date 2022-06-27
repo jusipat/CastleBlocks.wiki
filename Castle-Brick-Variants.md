@@ -2,7 +2,7 @@
 ## Castle Brick Variants
 _Note,_ there is no difference between castle brick variants. Their respective hardness values, resistance etc. remain the same no matter the variant.
 ### _Fabric 1.19+_
-In the latest version of CastleBlocks there are **7 different brick variants**.
+In the latest version of CastleBlocks there are **8 different brick variants**.
 * Stone Castle Bricks
 * Andesite Castle Bricks
 * Granite Castle Bricks
