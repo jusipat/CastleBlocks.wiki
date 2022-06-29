@@ -3,7 +3,7 @@
 ## Castle Brick Variants
 _Note,_ in versions predating v1.0.5, there is no difference between castle brick variants. Their respective hardness values, resistance etc. remain the same no matter the variant. In version v1.0.5, Deepslate Castle Bricks have a slight edge in hardness.
 ### _Fabric 1.19+_
-In the latest version of CastleBlocks there are **8 different brick variants**.
+In the latest version of CastleBlocks there are **9 different brick variants**.
 * Stone Castle Bricks
 * Andesite Castle Bricks
 * Granite Castle Bricks
