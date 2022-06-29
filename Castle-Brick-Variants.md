@@ -1,4 +1,4 @@
-![Castle Brick Variants](https://i.imgur.com/Qnj2V9Y.png)
+![](https://imgur.com/a/N13aNFI)
 ## Castle Brick Variants
 _Note,_ in versions predating v1.0.5, there is no difference between castle brick variants. Their respective hardness values, resistance etc. remain the same no matter the variant. In version v1.0.5, Deepslate Castle Bricks have a slight edge in hardness.
 ### _Fabric 1.19+_
