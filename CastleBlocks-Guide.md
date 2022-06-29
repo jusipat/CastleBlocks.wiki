@@ -5,7 +5,7 @@ This page contains all the information you need to start using CastleBlocks.
 ## Castle Bricks
 Castle bricks are special types of building blocks that cannot be easily mined by other players. 
 When you place or create a castle brick block, you become the owner of that block. 
-For you, the block can be broken slowly, but for any other player the block will be nearly unbreakable.
+For you, the block can be broken easily, but for any other player the block will be nearly unbreakable.
 
 ## Applications
 CastleBlocks is meant to be used in situations to prevent easy griefing. _Eg. Letting you be able to make cool looking castles in PvP servers that can't just be mined into during a fight._
