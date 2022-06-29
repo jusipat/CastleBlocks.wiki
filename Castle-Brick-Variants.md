@@ -8,6 +8,7 @@ In the latest version of CastleBlocks there are **8 different brick variants**.
 * Granite Castle Bricks
 * Diorite Castle Bricks
 * Sandstone Castle Bricks
+* Red Sandstone Castle Bricks
 * Blackstone Castle Bricks
 * Nether Castle Bricks
 * Deepslate Castle Bricks
