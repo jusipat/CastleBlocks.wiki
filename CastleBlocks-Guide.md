@@ -49,7 +49,7 @@ The information displayed from right-clicking with a trowel is subtly different 
 
 * ### Particle effects
 
-The Fabric 1.16 version of CastleBlocks creates particle effects on trowelling, this is not present in the Forge version.
+All Fabric version's of CastleBlocks creates particle effects on trowelling, this is not present in the Forge version.
 
 * ### Entrenchment
 
