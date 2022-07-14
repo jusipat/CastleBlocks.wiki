@@ -18,6 +18,7 @@ In the latest version of CastleBlocks there are **13 different brick variants**.
 * Prismarine Castle Bricks
 * Brick Castle Bricks
 ### _Fabric 1.16_
+1.16 notably lacks Deepslate bricks.
 * Stone Castle Bricks
 * Andesite Castle Bricks
 * Granite Castle Bricks
