@@ -2,7 +2,7 @@
 
 ## Castle Brick Variants
 _Note,_ in versions predating v1.0.5, there is no difference between castle brick variants. Their respective hardness values, resistance etc. remain the same no matter the variant. In version v1.0.5+, Deepslate Castle Bricks have a slight edge in hardness.
-### _Fabric 1.19+_
+### _Fabric 1.18+_
 In the latest version of CastleBlocks there are **13 different brick variants**.
 * Stone Castle Bricks
 * Andesite Castle Bricks
@@ -17,12 +17,19 @@ In the latest version of CastleBlocks there are **13 different brick variants**.
 * Purpur Castle Bricks
 * Prismarine Castle Bricks
 * Brick Castle Bricks
-### _Fabric 1.16+_
+### _Fabric 1.16_
 * Stone Castle Bricks
 * Andesite Castle Bricks
 * Granite Castle Bricks
 * Diorite Castle Bricks
 * Sandstone Castle Bricks
+* Red Sandstone Castle Bricks
+* Blackstone Castle Bricks
+* Nether Castle Bricks
+* End Stone Castle Bricks
+* Purpur Castle Bricks
+* Prismarine Castle Bricks
+* Brick Castle Bricks
 
 ### _Forge 1.7.10_
 In the backport to Forge 1.7.10 there are **only two brick variants listed below:**
