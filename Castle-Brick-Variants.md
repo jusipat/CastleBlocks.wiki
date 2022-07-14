@@ -1,7 +1,7 @@
 ![Castle Bricks](https://imgur.com/a/N13aNFI)
 
 ## Castle Brick Variants
-_Note,_ in versions predating v1.0.5, there is no difference between castle brick variants. Their respective hardness values, resistance etc. remain the same no matter the variant. In version v1.0.5+, Deepslate Castle Bricks along with End Stone have a slight edge in hardness.
+_Note,_ in versions predating v1.0.5, there is no difference between castle brick variants. Their respective hardness values, resistance etc. remain the same no matter the variant. In version v1.0.5+, Deepslate Castle Bricks along with End Stone have a slight edge in hardness and blast resistance.
 ### _Fabric 1.18+_
 In the latest version of CastleBlocks there are **13 different brick variants**.
 * Stone Castle Bricks
