@@ -13,6 +13,10 @@ In the latest version of CastleBlocks there are **9 different brick variants**.
 * Blackstone Castle Bricks
 * Nether Castle Bricks
 * Deepslate Castle Bricks
+* End Stone Castle Bricks
+* Purpur Castle Bricks
+* Prismarine Castle Bricks
+* Brick Castle Bricks
 ### _Fabric 1.16+_
 * Stone Castle Bricks
 * Andesite Castle Bricks
