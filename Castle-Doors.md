@@ -1,6 +1,7 @@
 Castle Doors are a lockable type of door which requires a key to open.
 Upon placing a Castle Door, it cannot be moved and will not drop itself if broken. It is additionally difficult to break, so make sure you place it in the right place!
 
+_info relevant in CastleBlocks versions v1.0.8.3 and up!_
 # Utility
 Castle doors are lockable and only those with keys can enter unless the doors are destroyed. They are still prone to mining, though it will take some time, or to TNT, which will make short work of the door! Keys are used to open and close the door, which must linked to the door. On placement, you will be given an already linked key as was made in the recipe for the door, to create more keys and link them to create backups and give other players the opportunity to use your door, see below!
 
