@@ -12,6 +12,7 @@ CastleBlocks is meant to be used in situations to prevent easy griefing. _Eg. Le
 
 ## Creating Castle Bricks
 To create castle bricks, you will need to create a trowel with one iron ingot and one stick.
+Netherite trowels are created via a netherite ingot and a diamond trowel in a smithing table.
 
 ![Trowel Crafting](https://i.imgur.com/00pVLxh.png)
 
