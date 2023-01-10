@@ -53,4 +53,4 @@ All Fabric version's of CastleBlocks creates particle effects on trowelling, thi
 
 * ### Entrenchment
 
-After logging off and back on using the Forge 1.7.10 version, either client or server, you will not be able to break your previously placed castle bricks. They are considered "entrenched" in the world and will remain there unless removed. _Pssst.. castle bricks make great looking ruins!_
+After logging off and back on using the Forge 1.7.10 version, either client or server, you will not be able to break your previously placed castle bricks. They are considered "entrenched" in the world and will be impossible to break for anyone unless removed in creative mode or exploded. _Pssst.. castle bricks make great looking ruins!_
